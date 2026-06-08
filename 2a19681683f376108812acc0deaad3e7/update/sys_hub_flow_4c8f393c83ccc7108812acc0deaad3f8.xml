@@ -1,0 +1,1151 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=83024000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>1c0be3f7833f32108812acc0deaad314</copied_from>
+        <copied_from_name>Client Onboarding 2</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>copy_of_client_onboarding_2</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Client Onboarding Record","reference":"x_1904636_client_0_client_onboarding","reference_display":"Client Onboarding","type":"reference","base_type":"reference","parent_table_name":null,"column_name":null,"choices":null,"usedInstances":{"45f48a21-6460-4941-a29e-665155b45522":["record"],"cc8a6884-b7aa-48a3-853d-f2b22c54fbdb":["record"],"d509b902-40e0-402f-991e-521bc38e4ec8":["record"],"927a2649-f993-47e8-8076-905e362e5227":["record"],"53af36f3-46c2-4165-b927-8c901b03ea9e":["conditions"],"8c353b1c-4bf3-477d-887e-363ab23488f1":["record"]},"attributes":{}},{"name":"Created or Updated_1.current.sales_person.manager","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Sales Person➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","choices":null,"usedInstances":{},"attributes":null},{"name":"Created or Updated_1.current.number","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"number","choices":null,"usedInstances":{"ed74611b-0252-443a-9647-01aeffa85a71":["parent"]},"attributes":null},{"name":"Created or Updated_1.current.onboarding_request_id","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Onboarding Request Id","reference":"","reference_display":"Onboarding Request Id","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"onboarding_request_id","choices":null,"usedInstances":{"ed74611b-0252-443a-9647-01aeffa85a71":["request"]},"attributes":null},{"name":"Created or Updated_1.current.approval_status","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Approval Status","reference":"","reference_display":"Approval Status","type":"choice","base_type":"choice","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"approval_status","choices":null,"usedInstances":{},"attributes":null},{"name":"{{static.ba82abf03710200044e0bfc8bcbe5d1a}}","label":"Callie Leboeuf","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":null,"column_name":null,"choices":null,"usedInstances":{"d509b902-40e0-402f-991e-521bc38e4ec8":["approval_conditions"]},"attributes":null},{"name":"ed74611b-0252-443a-9647-01aeffa85a71.Record.state","label":"3 - Create Task➛Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state","choices":[{"used":false,"label":"Pending","reference":false,"image":"","rawLabel":"Pending","selected":false,"missing":false,"value":"-5","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Open","reference":false,"image":"","rawLabel":"Open","selected":false,"missing":false,"value":"1","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Work in Progress","reference":false,"image":"","rawLabel":"Work in Progress","selected":false,"missing":false,"value":"2","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Closed Complete","reference":false,"image":"","rawLabel":"Closed Complete","selected":false,"missing":false,"value":"3","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Closed Incomplete","reference":false,"image":"","rawLabel":"Closed Incomplete","selected":false,"missing":false,"value":"4","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Closed Skipped","reference":false,"image":"","rawLabel":"Closed Skipped","selected":false,"missing":false,"value":"7","parameters":{"name":"task","dependent_values":[""]}}],"usedInstances":{},"attributes":null},{"name":"Updated_1.current.sales_person","label":"Trigger - Record Updated➛Client Onboarding Record➛Sales Person","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"sales_person","choices":null,"usedInstances":{},"attributes":null},{"name":"flow_variable.variable","label":"Flow Variables➛variable","reference":null,"reference_display":null,"type":"string","base_type":"string","parent_table_name":null,"column_name":null,"choices":[{"label":null,"value":null,"order":0.0}],"usedInstances":{"c20331b1-bf5c-4b58-aa06-f8f375989ad8":["record","conditions"]},"attributes":{"uiUniqueId":"08176aaa-a9a4-4ad1-934f-3b7d6bfb014d"}},{"name":"ed74611b-0252-443a-9647-01aeffa85a71.Record.request_item","label":"3 - Create Task➛Record➛Request item","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","parent_table_name":"sc_task","column_name":"request_item","choices":null,"usedInstances":{},"attributes":null},{"name":"Updated_1.current","label":"Trigger - Record Updated➛Client Onboarding Record","reference":"x_1904636_client_0_client_onboarding","reference_display":"Client Onboarding","type":"reference","base_type":"reference","parent_table_name":null,"column_name":null,"choices":null,"usedInstances":{"d509b902-40e0-402f-991e-521bc38e4ec8":["record"],"f532b0fe-c854-474e-934b-944057cefee2":["conditions"]},"attributes":{}},{"name":"Created or Updated_1.current.client_email","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Client Email","reference":"","reference_display":"Client Email","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"client_email","choices":[{"order":0.0}],"usedInstances":{"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":["ah_to"]},"attributes":null},{"name":"Created_1.current.sales_person.manager","label":"Trigger - Record Created➛Client Onboarding Record➛Sales Person➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","choices":null,"usedInstances":{"d509b902-40e0-402f-991e-521bc38e4ec8":["approval_conditions"]},"attributes":null},{"name":"Created or Updated_1.current.sys_id","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"sys_id","choices":null,"usedInstances":{"ed74611b-0252-443a-9647-01aeffa85a71":["parent"],"5b2b6601-6751-4587-aebb-ef35a9705192":["parent"],"e7cd3004-2dad-4db8-8a8b-e25634416b0b":["parent"],"61fb811d-728e-4adf-a7df-7cd678ff998d":["parent"],"4497b47f-aebb-4192-89cc-619ac8cd2511":["parent"]},"attributes":null},{"name":"Updated_1.current.sales_person.manager","label":"Trigger - Record Updated➛Client Onboarding Record➛Sales Person➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","choices":null,"usedInstances":{"d509b902-40e0-402f-991e-521bc38e4ec8":["approval_conditions"]},"attributes":null},{"name":"Created_1.current.sales_person.manager.email","label":"Trigger - Record Created➛Client Onboarding Record➛Sales Person➛Manager➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","choices":null,"usedInstances":{"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":["ah_cc"]},"attributes":null},{"name":"Created or Updated_1.current.client_name","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Client Name","reference":"","reference_display":"Client Name","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"client_name","choices":[{"order":0.0}],"usedInstances":{"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":[null]},"attributes":null},{"name":"d509b902-40e0-402f-991e-521bc38e4ec8.approval_state","label":"1 - Ask For Approval➛Approval State","reference":null,"reference_display":"Approval State","type":"choice","base_type":"choice","parent_table_name":null,"column_name":null,"choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.client_email","label":"Trigger - Record Created➛Client Onboarding Record➛Client Email","reference":"","reference_display":"Client Email","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"client_email","choices":null,"usedInstances":{"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":["ah_to"]},"attributes":null},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Client Onboarding Record","reference":"x_1904636_client_0_client_onboarding","reference_display":"Client Onboarding","type":"reference","base_type":"reference","parent_table_name":null,"column_name":null,"choices":null,"usedInstances":{"b4a1c7d8-d71f-4b59-8ea1-fe6d24c92b58":["record"],"d509b902-40e0-402f-991e-521bc38e4ec8":["record"],"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":["record"],"8c353b1c-4bf3-477d-887e-363ab23488f1":["record"],"ed74611b-0252-443a-9647-01aeffa85a71":["parent"],"a0f7300d-0f41-45b8-b8c7-82f3e7663b33":["record"],"53af36f3-46c2-4165-b927-8c901b03ea9e":["conditions"],"453f5cc4-d6b1-447a-9428-0e45b0806059":["record"],"927a2649-f993-47e8-8076-905e362e5227":["record"],"8be5f2e8-0be3-487e-b431-5c8a95c046e7":["requested_item"]},"attributes":{}},{"name":"Created_1.current.client_name","label":"Trigger - Record Created➛Client Onboarding Record➛Client Name","reference":"","reference_display":"Client Name","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"client_name","choices":null,"usedInstances":{"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":[null]},"attributes":null},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Client Onboarding Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"sys_id","choices":null,"usedInstances":{"ed74611b-0252-443a-9647-01aeffa85a71":["parent"],"bdc2db8b-c5ec-4d8c-bfcf-bccd49941e89":["field_values"],"121a79a5-5301-453a-8735-121eb92631e3":["field_values"],"580f0098-5b66-43bb-9ecd-5724c2b94d07":["field_values"],"88694d59-a246-440a-bafd-2e270e0dc38b":["field_values"]},"attributes":null},{"name":"Updated_1.current.sys_id","label":"Trigger - Record Updated➛Client Onboarding Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"sys_id","choices":[{"label":null,"value":null,"order":0}],"usedInstances":{},"attributes":null},{"name":"ed74611b-0252-443a-9647-01aeffa85a71.Record","label":"3 - Create Task➛Record","reference":"task","reference_display":"Task","type":"document_id","base_type":"document_id","parent_table_name":null,"column_name":null,"choices":null,"usedInstances":{"53af36f3-46c2-4165-b927-8c901b03ea9e":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created or Updated_1.current.additional_notes","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Additional Notes","reference":"","reference_display":"Additional Notes","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"additional_notes","choices":null,"usedInstances":{},"attributes":null},{"name":"Created or Updated_1.current.sales_person.manager.email","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Sales Person➛Manager➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","choices":[{"order":0.0}],"usedInstances":{"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":["ah_cc"]},"attributes":null}]</label_cache>
+        <master_snapshot>88a44ef483000b108812acc0deaad326</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Copy of Client Onboarding 2</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>c63c3e0d83848b108812acc0deaad395</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:24:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4c8f393c83ccc7108812acc0deaad3f8</sys_id>
+        <sys_mod_count>65</sys_mod_count>
+        <sys_name>Copy of Client Onboarding 2</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Client Onboarding" source="x_1904636_client_0">2a19681683f376108812acc0deaad3e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name>sys_hub_flow_4c8f393c83ccc7108812acc0deaad3f8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 06:08:33</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>a9558fcd83c48b108812acc0deaad37e</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=4c8f393c83ccc7108812acc0deaad3f8"/>
+    <sys_variable_value action="delete_multiple" query="document_key=4c8f393c83ccc7108812acc0deaad3f8"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1904636_client_0_client_onboarding">ready_for_approval=true<item endquery="false" field="ready_for_approval" goto="false" newquery="false" operator="=" or="false" value="true"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>false</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-03 05:28:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c63c3e0d83848b108812acc0deaad395</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:28:33</sys_updated_on>
+        <table>x_1904636_client_0_client_onboarding</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <data>{"run_on_extended":"false","run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any"}</data>
+        <identifier>4c8f393c83ccc7108812acc0deaad3f8</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-03 05:28:33</sys_created_on>
+        <sys_id>0e3c3e0d83848b108812acc0deaad396</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 06:28:27</sys_updated_on>
+        <trigger display_value="">c63c3e0d83848b108812acc0deaad395</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=4c8f393c83ccc7108812acc0deaad3f8^sys_idNOT IN0e3c3e0d83848b108812acc0deaad396"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=4c8f393c83ccc7108812acc0deaad3f8"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=4c8f393c83ccc7108812acc0deaad3f8^sys_idNOT IN008f393c83ccc7108812acc0deaad3fa"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>4c8f393c83ccc7108812acc0deaad3f8</id>
+        <name>Copy of Client Onboarding 2</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:24:47</sys_created_on>
+        <sys_id>008f393c83ccc7108812acc0deaad3fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-02 06:24:47</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=008f393c83ccc7108812acc0deaad3fa"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=4c8f393c83ccc7108812acc0deaad3f8^sys_idNOT IN008f793c83ccc7108812acc0deaad318,082cb60d83848b108812acc0deaad339,4c8f793c83ccc7108812acc0deaad311"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Copy of Client Onboarding 2">4c8f393c83ccc7108812acc0deaad3f8</model>
+        <model_id>4c8f393c83ccc7108812acc0deaad3f8</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_4c8f393c83ccc7108812acc0deaad3f8</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:24:48</sys_created_on>
+        <sys_id>008f793c83ccc7108812acc0deaad318</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-02 06:46:42</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=008f793c83ccc7108812acc0deaad318"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Copy of Client Onboarding 2">4c8f393c83ccc7108812acc0deaad3f8</model>
+        <model_id>4c8f393c83ccc7108812acc0deaad3f8</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_4c8f393c83ccc7108812acc0deaad3f8</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-03 05:28:09</sys_created_on>
+        <sys_id>082cb60d83848b108812acc0deaad339</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:28:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=082cb60d83848b108812acc0deaad339"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Copy of Client Onboarding 2">4c8f393c83ccc7108812acc0deaad3f8</model>
+        <model_id>4c8f393c83ccc7108812acc0deaad3f8</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_4c8f393c83ccc7108812acc0deaad3f8</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:24:48</sys_created_on>
+        <sys_id>4c8f793c83ccc7108812acc0deaad311</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-02 06:46:42</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=4c8f793c83ccc7108812acc0deaad311"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=4c8f393c83ccc7108812acc0deaad3f8"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4c8f393c83ccc7108812acc0deaad3f8"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=4c8f393c83ccc7108812acc0deaad3f8^sys_idNOT INfb5bfa8983848b108812acc0deaad3ca"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Copy of Client Onboarding 2">4c8f393c83ccc7108812acc0deaad3f8</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-03 05:24:51</sys_created_on>
+        <sys_id>fb5bfa8983848b108812acc0deaad3ca</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:28:31</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=4c8f393c83ccc7108812acc0deaad3f8^sys_idNOT IN188f793c83ccc7108812acc0deaad33c,21504f4583c48b108812acc0deaad3a0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Copy of Client Onboarding 2">4c8f393c83ccc7108812acc0deaad3f8</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:24:48</sys_created_on>
+        <sys_id>188f793c83ccc7108812acc0deaad33c</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:37:28</sys_updated_on>
+        <ui_id>d509b902-40e0-402f-991e-521bc38e4ec8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1XTW/bOBD9K4bOjpeyLEXOLdggQBe7GyAfvcSBQJGjhAVNqZTUxmv4v3coUpbipI5RO9sWyMUwhxzOm8c31PB26QnunXgwiYIQf46zgPhjn8QQxTGbEsriKAongTf0FJ0DrqRFofMvVCYaaJkrnMBBbWbwLxdlIeniY2dhD0JyDco7ub0begXVuEsF2jtZbkxViwISSVOQ6HhVaaHu0X1XcK3jqUM3uGzRfRe2CYgTZRsq19zgGg89eKxAccDQGZUlDL05VZxWuV6sLbgLv1CyMzwIVdmM5/SxFP/h1n5EzMIMMEfm6FgPE0dVy1IuGFwUlUBojaWiqWwpzGU9V//aPAzJkNFaVj2S6xL3g8KANigcpOzqIf962QY8F6rJz03KnFG5HtEKWUjrCkpzMLW43uDGWv7ePB2QMMeIyRzZRUtiKBZNFAQ9H91LHIwymX9FdKW4VyPKTIYjJJOOztF+1pg/Ui1Muv/gNuhswt0o8bmGD+b0o3EaTUnMj3hG0qNJHIRHlAE5gsgPIeQRC/3AWzXUJp9rk5QlydGRWEZxQcm0KKpThPAFXOarodM/8bMxTKdjkvqEBITEISNxAGlwHB0HlMcvCCkTIPnbyP/cbD1oTny4M75nJXDuAH4PuCuAZpgoG+zgRRAT8pOqoNL1PkXwNtp+Tac24VfEyraKAXqX9ae81ur/1uoO8Frnvyy+Taluwt6i1OBdqb+wUo/jbVJgpDtyDQxPtCfR5fKmQITAE3/Eao2kVKvVAXV7lrPa0Db4cNYKdwe0rfdlC3cTvpMqd7sngndaJdu1amWwi1SD8btQD3ylhtuOPpt2J81rpAR12ZfqzLNIZ97JzFO5gpk3nHlmVWL00JhxBSJcTzS25XK1spZaU7eB3xt23pwuymZlyR6A19Jan1issp39kJVy5QIMzhD3H9eid9O/ztq63Grr/yKRbSveZmKZE/17PjzYPT/5Tbvyt2u2k7Y1NNWCJb53Nz3ZqgvoiWDdlLJccWHwlr3Csq0slKdqcXP7wgdhVFIJZYJ54JNuhHKg96BXq7vn4t9jpx8rmu4hioIu24LZgZj1F8b5bSXKFU73uHVOrmgmh/rg/Lze6Nesmn0LJGVbOw3WnbvlriuJx8SfkkkURAmTwsQj7Z9cpTnV3L7MN+T/Z7NkcNFf8mO6vjZ4nrT7O+TyxPl5bk7FzXCjvfcP2N6/C3h/Ad99A8LbRDoxFAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=188f793c83ccc7108812acc0deaad33c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Copy of Client Onboarding 2">4c8f393c83ccc7108812acc0deaad3f8</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-03 05:46:33</sys_created_on>
+        <sys_id>21504f4583c48b108812acc0deaad3a0</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 06:08:23</sys_updated_on>
+        <ui_id>f532b0fe-c854-474e-934b-944057cefee2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VWTW/iMBD9KyjnCDmF0m5vFVWllfohtd1eupXlxA5Ya5Ks7UAp4r/v+COBQkphlQOrPUFmxp43M+/ZflkEnAYXAUr7CJHo9PwMoV4PocGgl5AojnuDJEbx6bcgDDIyYRCpcqmxnhcMTFMiytpGVAImylUhyPzZe0hH5513sCdjLqhkWXDx8hoGBZGwm2YyuFhsuPaFI0jMBIQ+Qu7Ok8PTANH+XECOnCfV941fOqyMuaQGSi8M2JtmGWWAISVCsTCYkIwSnct5bZGM0PtMrAxjnmnYLTDBb4q/Q77eiYlLGVSVMOerP7FvkTOnV0STRy3LRJfShzqwCvqxqMusG9nQcw8fLcNV/LuJJ5vxlK0viJbQb8pSUgo9/Luc0aE5T0xOV+B9oXkOUw96Zi4kFlX5uSgn2Z2bZVAjfG4gm/NcfcK5UkGzWWEGaibkx5U+jvPZQzWNa55ZXN4p8oSI+otoLXlcatOXRZBSnHImKOaZ4JnJBGMz9GGCTSADnpCi4NkIFzKfcrsr1DLpjgR8dFORz0wv+CjrksRU3gVike412K+s+ZlIbrpwC9vA4tAkHMNSnw+rRPJC4xmnI6ZX2asomusZEb+a/J5xuBqULS9YhoGaq6EgSq2aDTTFv0vTA9d63z1sB2WXWBSXUMGU+UYZDljZJmc7ZXu6IVE36HW+zBVOQF+aUZNw6zTZ8h92quwBr+rQvWFrJ55/htgfK44PNuLj0XJtHJ0756io39rxco7aOV6a5L8tz4PUuS07Q8N/R3WHi8L15gtl9HdeaINoxTMYMpZMQUvVmjIihNC2HqLQmQ+TwR5YKhnckrfOQw2mEaFXApCUjeyptS6D77XVa6Dfmgb6x6uBaliNt1M1s5Yvp2NRw1dCON/9skMrmiV5RrnBuK4DcwNw+rOExXSx+FFQexdE3aSU0DG9XDZfGl8tOUxAe9RQCWi4XkRTYdX7dNN207RB9ehqUUToeGXU+lVyLBrZ68bYTbJ+vOKT2+6DRgAZ1EYEdn/sCbwhi0sf0jL7LbCK/U8e2QZQz3n72fR4sss2Hk/o/3w8Hee1AIC4AIZgN0KVl9K2cooTUSrrkCRTbq8WL5HXP4o9uVSvEAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=21504f4583c48b108812acc0deaad3a0"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=4c8f393c83ccc7108812acc0deaad3f8"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=4c8f393c83ccc7108812acc0deaad3f8^sys_idNOT INbe7e328183c48b108812acc0deaad3c4"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fe7e328183c48b108812acc0deaad3c3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Copy of Client Onboarding 2">4c8f393c83ccc7108812acc0deaad3f8</flow>
+        <flow_variables_assigned>variable</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-03 05:38:26</sys_created_on>
+        <sys_id>be7e328183c48b108812acc0deaad3c4</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:38:58</sys_updated_on>
+        <ui_id>e68d28bf-2462-4888-8091-b0b41ebb8031</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/92RzQqDMBCE3yVnLdEqqDePvUsvRUpM1nZpakISFRHfvQn0795bL8vwLTvMsCtRo9Ojs42qrcXLQKpTGxEcAvN6JShIRUhEBnYHryZmkHUSPJmYHANaV5HTsitpGmcUqB9pH5dlAnGeJh3fF5ABL3ZMa6P8zdk65mDbvINAqyVbjj8b8StKYeCZ3nKD2tXc4eRteyYtbG30jv5vvQRwtKiGJuQ/vD4XFosvh/wbzcrceqnmD9seAULhVgMCAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=4c8f393c83ccc7108812acc0deaad3f8^sys_idNOT IN5c8f793c83ccc7108812acc0deaad36e,5d744ab483000b108812acc0deaad39c"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>4c8f393c83ccc7108812acc0deaad3f8</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created or Updated_1.current.client_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:24:49</sys_created_on>
+        <sys_id>5c8f793c83ccc7108812acc0deaad36e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-02 06:24:49</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c06d6c93-8b66-45b3-b05a-f11ee77b8e06</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>4c8f393c83ccc7108812acc0deaad3f8</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.client_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:46:27</sys_created_on>
+        <sys_id>5d744ab483000b108812acc0deaad39c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-02 06:46:27</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>cde32143-4f66-4ed6-a108-29420805c599</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=4c8f393c83ccc7108812acc0deaad3f8^sys_idNOT IN284eba4183c48b108812acc0deaad33e"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=08176aaa-a9a4-4ad1-934f-3b7d6bfb014d</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>variable</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>variable</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Copy of Client Onboarding 2">4c8f393c83ccc7108812acc0deaad3f8</model>
+        <model_id>4c8f393c83ccc7108812acc0deaad3f8</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_4c8f393c83ccc7108812acc0deaad3f8</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-03 05:37:28</sys_created_on>
+        <sys_id>284eba4183c48b108812acc0deaad33e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:37:28</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4c8f393c83ccc7108812acc0deaad3f8</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:24:48</sys_created_on>
+        <sys_id>808f793c83ccc7108812acc0deaad31b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Client Onboarding" source="x_1904636_client_0">2a19681683f376108812acc0deaad3e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-02 06:24:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4c8f393c83ccc7108812acc0deaad3f8</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:24:48</sys_created_on>
+        <sys_id>8c8f793c83ccc7108812acc0deaad316</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Client Onboarding" source="x_1904636_client_0">2a19681683f376108812acc0deaad3e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-02 06:24:48</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_4c8f393c83ccc7108812acc0deaad3f8</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-03 05:28:09</sys_created_on>
+        <sys_id>c42cb60d83848b108812acc0deaad343</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Client Onboarding" source="x_1904636_client_0">2a19681683f376108812acc0deaad3e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:28:09</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_4c8f393c83ccc7108812acc0deaad3f8"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_4c8f393c83ccc7108812acc0deaad3f8"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=237424000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>1c0be3f7833f32108812acc0deaad314</copied_from>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>copy_of_client_onboarding_2</internal_name>
+        <label_cache>[{"name":"Updated_1.current.sales_person.manager","label":"Trigger - Record Updated➛Client Onboarding Record➛Sales Person➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"d509b902-40e0-402f-991e-521bc38e4ec8":["approval_conditions"]}},{"name":"Updated_1.current.sales_person","label":"Trigger - Record Updated➛Client Onboarding Record➛Sales Person","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"sales_person","usedInstances":{}},{"name":"Updated_1.current","label":"Trigger - Record Updated➛Client Onboarding Record","reference":"x_1904636_client_0_client_onboarding","reference_display":"Client Onboarding","type":"reference","base_type":"reference","usedInstances":{"d509b902-40e0-402f-991e-521bc38e4ec8":["record"]},"attributes":{}},{"name":"Created_1.current.client_name","label":"Trigger - Record Created➛Client Onboarding Record➛Client Name","reference":"","reference_display":"Client Name","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"client_name","usedInstances":{"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":[null]}},{"name":"Created_1.current.sales_person.manager.email","label":"Trigger - Record Created➛Client Onboarding Record➛Sales Person➛Manager➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":["ah_cc"]}},{"name":"Created_1.current.client_email","label":"Trigger - Record Created➛Client Onboarding Record➛Client Email","reference":"","reference_display":"Client Email","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"client_email","usedInstances":{"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":["ah_to"]}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Client Onboarding Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"sys_id","usedInstances":{"ed74611b-0252-443a-9647-01aeffa85a71":["parent"],"bdc2db8b-c5ec-4d8c-bfcf-bccd49941e89":["field_values"],"121a79a5-5301-453a-8735-121eb92631e3":["field_values"],"580f0098-5b66-43bb-9ecd-5724c2b94d07":["field_values"],"88694d59-a246-440a-bafd-2e270e0dc38b":["field_values"]}},{"name":"Created_1.current.sales_person.manager","label":"Trigger - Record Created➛Client Onboarding Record➛Sales Person➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{"d509b902-40e0-402f-991e-521bc38e4ec8":["approval_conditions"]}},{"name":"ed74611b-0252-443a-9647-01aeffa85a71.Record.request_item","label":"3 - Create Task➛Record➛Request item","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","parent_table_name":"sc_task","column_name":"request_item","usedInstances":{}},{"name":"Created or Updated_1.current.client_email","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Client Email","reference":"","reference_display":"Client Email","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"client_email","choices":[{"order":0.0}],"usedInstances":{"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":["ah_to"]}},{"name":"Created or Updated_1.current.sys_id","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"sys_id","usedInstances":{"ed74611b-0252-443a-9647-01aeffa85a71":["parent"],"5b2b6601-6751-4587-aebb-ef35a9705192":["parent"],"e7cd3004-2dad-4db8-8a8b-e25634416b0b":["parent"],"61fb811d-728e-4adf-a7df-7cd678ff998d":["parent"],"4497b47f-aebb-4192-89cc-619ac8cd2511":["parent"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Client Onboarding Record","reference":"x_1904636_client_0_client_onboarding","reference_display":"Client Onboarding","type":"reference","base_type":"reference","usedInstances":{"45f48a21-6460-4941-a29e-665155b45522":["record"],"cc8a6884-b7aa-48a3-853d-f2b22c54fbdb":["record"],"d509b902-40e0-402f-991e-521bc38e4ec8":["record"],"927a2649-f993-47e8-8076-905e362e5227":["record"],"53af36f3-46c2-4165-b927-8c901b03ea9e":["conditions"],"8c353b1c-4bf3-477d-887e-363ab23488f1":["record"]},"attributes":{}},{"name":"Created or Updated_1.current.sales_person.manager","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Sales Person➛Manager","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"sys_user","column_name":"manager","usedInstances":{}},{"name":"Created or Updated_1.current.client_name","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Client Name","reference":"","reference_display":"Client Name","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"client_name","choices":[{"order":0.0}],"usedInstances":{"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":[null]}},{"name":"d509b902-40e0-402f-991e-521bc38e4ec8.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Client Onboarding Record","reference":"x_1904636_client_0_client_onboarding","reference_display":"Client Onboarding","type":"reference","base_type":"reference","usedInstances":{"b4a1c7d8-d71f-4b59-8ea1-fe6d24c92b58":["record"],"d509b902-40e0-402f-991e-521bc38e4ec8":["record"],"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":["record"],"8c353b1c-4bf3-477d-887e-363ab23488f1":["record"],"ed74611b-0252-443a-9647-01aeffa85a71":["parent"],"a0f7300d-0f41-45b8-b8c7-82f3e7663b33":["record"],"53af36f3-46c2-4165-b927-8c901b03ea9e":["conditions"],"453f5cc4-d6b1-447a-9428-0e45b0806059":["record"],"927a2649-f993-47e8-8076-905e362e5227":["record"],"8be5f2e8-0be3-487e-b431-5c8a95c046e7":["requested_item"]},"attributes":{}},{"name":"Created or Updated_1.current.number","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"number","usedInstances":{"ed74611b-0252-443a-9647-01aeffa85a71":["parent"]}},{"name":"ed74611b-0252-443a-9647-01aeffa85a71.Record","label":"3 - Create Task➛Record","reference":"task","reference_display":"Task","type":"document_id","base_type":"document_id","usedInstances":{"53af36f3-46c2-4165-b927-8c901b03ea9e":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created or Updated_1.current.onboarding_request_id","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Onboarding Request Id","reference":"","reference_display":"Onboarding Request Id","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"onboarding_request_id","usedInstances":{"ed74611b-0252-443a-9647-01aeffa85a71":["request"]}},{"name":"Created or Updated_1.current.approval_status","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Approval Status","reference":"","reference_display":"Approval Status","type":"choice","base_type":"choice","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"approval_status","usedInstances":{}},{"name":"Created or Updated_1.current.additional_notes","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Additional Notes","reference":"","reference_display":"Additional Notes","type":"string","base_type":"string","parent_table_name":"x_1904636_client_0_client_onboarding","column_name":"additional_notes","usedInstances":{}},{"name":"Created or Updated_1.current.sales_person.manager.email","label":"Trigger - Record Created or Updated➛Client Onboarding Record➛Sales Person➛Manager➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","choices":[{"order":0.0}],"usedInstances":{"4b57dc0c-e357-42fb-b66a-18e15abe1ea1":["ah_cc"]}},{"name":"ed74611b-0252-443a-9647-01aeffa85a71.Record.state","label":"3 - Create Task➛Record➛State","reference":"","reference_display":"State","type":"choice","base_type":"choice","parent_table_name":"sc_task","column_name":"state","choices":[{"used":false,"label":"Pending","reference":false,"image":"","rawLabel":"Pending","selected":false,"missing":false,"value":"-5","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Open","reference":false,"image":"","rawLabel":"Open","selected":false,"missing":false,"value":"1","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Work in Progress","reference":false,"image":"","rawLabel":"Work in Progress","selected":false,"missing":false,"value":"2","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Closed Complete","reference":false,"image":"","rawLabel":"Closed Complete","selected":false,"missing":false,"value":"3","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Closed Incomplete","reference":false,"image":"","rawLabel":"Closed Incomplete","selected":false,"missing":false,"value":"4","parameters":{"name":"task","dependent_values":[""]}},{"used":false,"label":"Closed Skipped","reference":false,"image":"","rawLabel":"Closed Skipped","selected":false,"missing":false,"value":"7","parameters":{"name":"task","dependent_values":[""]}}],"usedInstances":{}},{"name":"{{static.ba82abf03710200044e0bfc8bcbe5d1a}}","label":"Callie Leboeuf","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{"d509b902-40e0-402f-991e-521bc38e4ec8":["approval_conditions"]}}]</label_cache>
+        <master>true</master>
+        <name>Copy of Client Onboarding 2</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Copy of Client Onboarding 2">4c8f393c83ccc7108812acc0deaad3f8</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:47:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>88a44ef483000b108812acc0deaad326</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:28:33</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=88a44ef483000b108812acc0deaad326"/>
+    <sys_variable_value action="delete_multiple" query="document_key=88a44ef483000b108812acc0deaad326"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=88a44ef483000b108812acc0deaad326"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=88a44ef483000b108812acc0deaad326^sys_idNOT INcca44ef483000b108812acc0deaad327"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>88a44ef483000b108812acc0deaad326</id>
+        <name>Copy of Client Onboarding 2</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:47:11</sys_created_on>
+        <sys_id>cca44ef483000b108812acc0deaad327</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-02 06:47:11</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=cca44ef483000b108812acc0deaad327"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=88a44ef483000b108812acc0deaad326^sys_idNOT IN40a44ef483000b108812acc0deaad340,4ca44ef483000b108812acc0deaad329,a42cf60d83848b108812acc0deaad33c"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Copy of Client Onboarding 2">88a44ef483000b108812acc0deaad326</model>
+        <model_id>88a44ef483000b108812acc0deaad326</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_88a44ef483000b108812acc0deaad326</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:47:11</sys_created_on>
+        <sys_id>40a44ef483000b108812acc0deaad340</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:28:33</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=40a44ef483000b108812acc0deaad340"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Copy of Client Onboarding 2">88a44ef483000b108812acc0deaad326</model>
+        <model_id>88a44ef483000b108812acc0deaad326</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_88a44ef483000b108812acc0deaad326</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:47:11</sys_created_on>
+        <sys_id>4ca44ef483000b108812acc0deaad329</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:28:33</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=4ca44ef483000b108812acc0deaad329"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Copy of Client Onboarding 2">88a44ef483000b108812acc0deaad326</model>
+        <model_id>88a44ef483000b108812acc0deaad326</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_88a44ef483000b108812acc0deaad326</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-03 05:28:11</sys_created_on>
+        <sys_id>a42cf60d83848b108812acc0deaad33c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:28:11</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a42cf60d83848b108812acc0deaad33c"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=88a44ef483000b108812acc0deaad326"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=88a44ef483000b108812acc0deaad326"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=88a44ef483000b108812acc0deaad326^sys_idNOT IN50a44ef483000b108812acc0deaad37e"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Copy of Client Onboarding 2">88a44ef483000b108812acc0deaad326</flow>
+        <generation_source/>
+        <name>Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:47:12</sys_created_on>
+        <sys_id>50a44ef483000b108812acc0deaad37e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:28:33</sys_updated_on>
+        <trigger_definition display_value="Updated">bb695e60c31322002841b63b12d3aea5</trigger_definition>
+        <trigger_inputs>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</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=88a44ef483000b108812acc0deaad326^sys_idNOT IN00a44ef483000b108812acc0deaad36f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Copy of Client Onboarding 2">88a44ef483000b108812acc0deaad326</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:47:12</sys_created_on>
+        <sys_id>00a44ef483000b108812acc0deaad36f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:28:12</sys_updated_on>
+        <ui_id>d509b902-40e0-402f-991e-521bc38e4ec8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YXW/jKBT9KxHPaRbHsev0rWpUaVa7U6kf89JUFgbcsiLYY+yZZqP897kYHHucTibdplK76ksVLhc493BOAd+ukGDoBPFJ6Afw5zj1sTf2cMTDKKJTTGgUhsHER0OkyIJDJsnzIvtGZFxwojMFHdCoTA/8ZELnkiy/tBH6ICQruEInt3dDlJMCZil5gU5Wva59YUiScAmppw7H4LLB8UuA5TI3HboshLp37b/cNFdNMCuYgTUeIv5YcsU44EmJ1HyIFkQxUmbFchOBqdmFkm3gQajSFrwgj1r8C+t5ITaJKYcSqWNj04wdUzaczkhJAElFy6rYEJcJyrUlh/GUVLI868ZswkVeCiiyHlKSRDajM1kt1GfLCNpM0NmYSgMInptKDXRXR3r1kH2/bFCeC1WT4jplRonctEgJ1CVVafCsUCWueyzbyBbPXPIFrBgvYJ8gEpvNEvUqAHoxupfQGKUy+w7otLhXI0JNhSPYATI6h/isDn8hhTDl/g3TwGCz3I0SXyv+yegoHCfhFEfsiKU4OZpEfnBEKMdHPPQCHrCQBp6P1kOkl/pMEq1bomCH4q+VKdPS5giKLcdmCC1EXp4CqG/ccbEeOhdhLx3z6XSMEw9jH+MooDjyeeIfh8c+YdETIk0Fl+ywJtoDxZaJzh2MX8FzFqqbcZ30s43q8YPPtuPgVoowfk9egsVfYqXXccjz1W4p+I3k6U6x8c7B8U9WFep1FL8HiEbxf1oUfcH3wf0Xvfsfev//6/042iU1iltJFZyCMDpCX61ucsDMWeyNaFUATeV6fQD17wGpUf9lg6mP0emdZbSq90KwnuBnrmfwadYqHu9WvNXFPoL3xx9yf5Nyp8EubaXTVkqsApJA3V3Bz5HFPkcnc6QyxedoOEcmKzbaqsOQAQg3HXVstVqvbaQqiJvA6zTb0YwsdZ2p6QNnlbTRnyJxLX4XP4Tf9uCk8dus4oOZJWWbpuZZ0uC0vIits+bKJdQz/XEtumdOcLAzZ/KeTpyXvlZe7xESN1dn4zD4R/EKr4zJTv3xjtg213iaKSZMBbpjT3v55/pULW9unzicRppIrmOoDJ7RI1AVuefFen23baEXzPQ86+1R+uaoA8fo31HhLNh+MnCDuvZrPzS4Tme9yaEOv3d223ub3ju8zRK681pFW21ZNltjPcbeFE9CP4ypFGY93PzIVJKRgtkvIT0TndUpg4tuyvPcsQfixh3XDnKvAueHuvnUs6ce1nv2eM88gqwxnvTBhwvejAvufgBBjVVgGhYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=00a44ef483000b108812acc0deaad36f"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=88a44ef483000b108812acc0deaad326"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=88a44ef483000b108812acc0deaad326"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=88a44ef483000b108812acc0deaad326^sys_idNOT IN14a44ef483000b108812acc0deaad37e,d4a44ef483000b108812acc0deaad37e"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>88a44ef483000b108812acc0deaad326</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created or Updated_1.current.client_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:47:12</sys_created_on>
+        <sys_id>14a44ef483000b108812acc0deaad37e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-02 06:47:12</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c06d6c93-8b66-45b3-b05a-f11ee77b8e06</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>88a44ef483000b108812acc0deaad326</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.client_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:47:12</sys_created_on>
+        <sys_id>d4a44ef483000b108812acc0deaad37e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-02 06:47:12</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>cde32143-4f66-4ed6-a108-29420805c599</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=88a44ef483000b108812acc0deaad326"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_88a44ef483000b108812acc0deaad326</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:47:11</sys_created_on>
+        <sys_id>48a44ef483000b108812acc0deaad33c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Client Onboarding" source="x_1904636_client_0">2a19681683f376108812acc0deaad3e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-02 06:47:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_88a44ef483000b108812acc0deaad326</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:47:11</sys_created_on>
+        <sys_id>48a44ef483000b108812acc0deaad35f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Client Onboarding" source="x_1904636_client_0">2a19681683f376108812acc0deaad3e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-02 06:47:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_88a44ef483000b108812acc0deaad326</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-03 05:28:11</sys_created_on>
+        <sys_id>682cf60d83848b108812acc0deaad343</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Client Onboarding" source="x_1904636_client_0">2a19681683f376108812acc0deaad3e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:28:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_88a44ef483000b108812acc0deaad326"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_88a44ef483000b108812acc0deaad326"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>4c8f393c83ccc7108812acc0deaad3f8</sys_id>
+        <latest_snapshot>88a44ef483000b108812acc0deaad326</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch5-12-17-2025_01-05-2026_2218.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=4c8f393c83ccc7108812acc0deaad3f8^sys_idNOT INdca44ef483000b108812acc0deaad3cf"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"dca44ef483000b108812acc0deaad3cf","name":"plan","plan_signature":null}}</plan>
+        <plan_id>4c8f393c83ccc7108812acc0deaad3f8</plan_id>
+        <snapshot>5a4d76cd83848b108812acc0deaad31c</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-02 06:47:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dca44ef483000b108812acc0deaad3cf</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 05:28:33</sys_updated_on>
+        <trigger display_value="">c63c3e0d83848b108812acc0deaad395</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=4c8f393c83ccc7108812acc0deaad3f8"/>
+</record_update>
