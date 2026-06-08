@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1904636_client_0.client_staging_user" name="x_1904636_client_0.client_staging_user">2f96d73f837b32108812acc0deaad39f</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-30 10:11:30</sys_created_on>
+        <sys_id>3796577f837b32108812acc0deaad3fe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>2f96d73f837b32108812acc0deaad39f</sys_name>
+        <sys_package display_value="Client Onboarding" source="x_1904636_client_0">2a19681683f376108812acc0deaad3e7</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+        <sys_update_name>sys_embedded_help_role_3796577f837b32108812acc0deaad3fe</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-30 10:11:30</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d126973f837b32108812acc0deaad3e6" label="Client Staging" max_length="40" name="x_1904636_client_0_client_staging" type="collection">
+        <element label="Email of Company" max_length="40" name="email_of_company" type="string"/>
+        <element display="true" label="Name of Company" max_length="40" name="name_of_company" type="string"/>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

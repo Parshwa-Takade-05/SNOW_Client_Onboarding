@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="46ca599a837b76108812acc0deaad309" sys_domain="global" table="x_1904636_client_0_client_onboarding" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-25 09:19:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8aca599a837b76108812acc0deaad30f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1904636_client_0_client_onboarding" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">46ca599a837b76108812acc0deaad309</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">84e9a81683f376108812acc0deaad379</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-25 09:19:34</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-25 09:19:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>86ca599a837b76108812acc0deaad311</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1904636_client_0_client_onboarding" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">46ca599a837b76108812acc0deaad309</sys_ui_form>
+            <sys_ui_section caption="Client Organization Details" display_value="Client Organization Details" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">46ca599a837b76108812acc0deaad305</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-25 09:19:34</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-25 09:19:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d6ca599a837b76108812acc0deaad318</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1904636_client_0_client_onboarding" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">46ca599a837b76108812acc0deaad309</sys_ui_form>
+            <sys_ui_section caption="Key Stakeholders / Contacts" display_value="Key Stakeholders / Contacts" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">0eca599a837b76108812acc0deaad307</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-25 09:19:34</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-25 09:24:47</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>62fb9d1e837b76108812acc0deaad39d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1904636_client_0_client_onboarding" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">46ca599a837b76108812acc0deaad309</sys_ui_form>
+            <sys_ui_section caption="Business Objectives &amp; Requirements" display_value="Business Objectives &amp; Requirements" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">eafb9d1e837b76108812acc0deaad397</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-25 09:24:47</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-25 09:26:30</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3b5c1d5e837b76108812acc0deaad30a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1904636_client_0_client_onboarding" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">46ca599a837b76108812acc0deaad309</sys_ui_form>
+            <sys_ui_section caption="Current Systems &amp; Environment" display_value="Current Systems &amp; Environment" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">335cd95e837b76108812acc0deaad37c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-25 09:26:30</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-25 09:31:28</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>188dddde837b76108812acc0deaad3a2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1904636_client_0_client_onboarding" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">46ca599a837b76108812acc0deaad309</sys_ui_form>
+            <sys_ui_section caption="Integration Requirements" display_value="Integration Requirements" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">d48dddde837b76108812acc0deaad39c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-25 09:31:28</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-25 09:34:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8f3e955283bb76108812acc0deaad3c1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1904636_client_0_client_onboarding" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">46ca599a837b76108812acc0deaad309</sys_ui_form>
+            <sys_ui_section caption="Security &amp; Compliance" display_value="Security &amp; Compliance" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">f63e955283bb76108812acc0deaad3bb</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-25 09:34:38</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-25 09:36:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>559e919283bb76108812acc0deaad37a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1904636_client_0_client_onboarding" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">46ca599a837b76108812acc0deaad309</sys_ui_form>
+            <sys_ui_section caption="Project Timeline &amp; Priority" display_value="Project Timeline &amp; Priority" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">999e919283bb76108812acc0deaad35a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-25 09:36:10</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-25 09:38:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ec0f15d283bb76108812acc0deaad339</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1904636_client_0_client_onboarding" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">46ca599a837b76108812acc0deaad309</sys_ui_form>
+            <sys_ui_section caption="Support &amp; Communication" display_value="Support &amp; Communication" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">240fd1d283bb76108812acc0deaad3cf</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-25 09:38:01</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-25 09:39:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c06f111683bb76108812acc0deaad3a9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1904636_client_0_client_onboarding" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">46ca599a837b76108812acc0deaad309</sys_ui_form>
+            <sys_ui_section caption="Attachments &amp; Additional Info" display_value="Attachments &amp; Additional Info" name="x_1904636_client_0_client_onboarding" sys_domain="global" view="Default view">c86f111683bb76108812acc0deaad331</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-25 09:39:38</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1904636_client_0_client_onboarding</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-25 09:19:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>46ca599a837b76108812acc0deaad309</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1904636_client_0_client_onboarding</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Client Onboarding" source="x_1904636_client_0">2a19681683f376108812acc0deaad3e7</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Client Onboarding">2a19681683f376108812acc0deaad3e7</sys_scope>
+            <sys_update_name>sys_ui_form_sections_46ca599a837b76108812acc0deaad309</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-25 09:19:34</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>
